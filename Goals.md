@@ -1,0 +1,1 @@
+Elemental is Scratch for front-end web design. Elemental shares Scratch's goals - to have a low point of entry for new/young users interested in learning the basics of web design and programming, but wide walls and a high ceiling for those who wish to create more.
