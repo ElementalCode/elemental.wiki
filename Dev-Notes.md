@@ -1,0 +1,38 @@
+# Dev Notes: Things to remember while contributing to Elemental
+
+The following is a list of things (in no particular order) that every Elemental dev must bear in mind. Be sure to return to this list frequently, as the it will continue to grow and morph over time.
+
+## UX - User Experience
+### Project Goal
+The goal of elemental is to help users progress from Scratch to front-end programming. Elemental should closely match typed web languages, while still being as simple as possible for beginners. Transitioning from Scratch to Elemental should be easy, as should switching from Elemental to typed languages.
+
+It should be impossible, with Elemental, to write code that is difficult to read or is otherwise considered "bad practice". Doing so will teach users how to write *good* code, rather than just *working* code (which will be extremely beneficial once the user has transitioned to typed languages.)
+
+## UI - User Interface
+### Colors
+The main theme colors of Elemental are **Green** and **Black** (or, more specifically, a dark grey). Here are the color codes to use in design:
+
+**Green:**  
+Light - `#2ecc71`, `rgb(46,204,113)`
+
+Dark - `#27AE60`, `rgb(39,174,96)`
+
+Extra Dark - `#3D7555`, `rgb(61,117,85)`
+
+**Dark Grey:**  
+Regular - `#323232`, `rgb(50,50,50)`
+
+Extra Dark - `#1D1E1A`, `rgb(29,30,26)`
+
+## BTS - Behind the Scenes
+### Code Structure / Style Guide
+In order to keep code consistent accross the entire site, we have decided upon using Google's Style Guide. The guide explains exactly how to format your code. As long as everyone follows the guide, code will be clean and easy to read!
+
+**Style Guide Link:** http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml
+(For a javascript guide, go [here](http://google.github.io/styleguide/javascriptguide.xml).)
+> *Exception*: Alphabetising properties in CSS will not be enforced, as it is time consuming and doesn't contribute greatly to readability. Any alphabetised code is appreciated, but will never be required.
+
+### Pushing Code
+Every change created to Elemental (aside from *minor* `readme` tweaks) must be created as a seperate branch. Never commit to a branch unless the code as been tested, and only submit a pull request to `master` once the code is ready for production. ***Never, ever accept your own pull request.*** No matter how small, always have at least one other person review your code before merging with the `master` branch. Additionally, **code should never be pushed directly to master**.
+___
+That's all for now. Remember to check back every week or so to see if there are new updates! Happy coding. :)
