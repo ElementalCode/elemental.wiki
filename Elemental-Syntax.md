@@ -22,3 +22,6 @@ This is the the Work Space Format. It's how Elemental will store the code while 
     |-styles.css
     |-funny_dog_picture.jpg
     |-scripts.js
+    |-_elem_files
+     |-html.json
+     |-css.json
