@@ -15,18 +15,10 @@ Its parameters are as follows:
 
 ##Save Format
 
-This is the the Work Space Format. It's how Elemental will store the code while it's in development.
+This is the the Work Space Format. It's how Elemental will store the code while it's in development. Basically, it's a renamed ZIP file that contains all of the HTML, JS, and CSS resources. Javascript libraries exist to create ZIP files without going to the server. The editor will read in the ZIP file and parse it to the block format.
 
-### Boilerplate stuff
-[This](http://scratchblocks.github.io/#html%20%3A%3A%20hat%20events%0Ahead%20%3A%3A%20cstart%20control%0A%2F%2F%20stuff%0Abody%20%3A%3A%20celse%0A%2F%2F%20stuff%0A%3A%3Acend%20cap) becomes this:
-
-```
-{
-  head: [
-    // stuff
-  ],
-  body: [
-    //stuff
-  ]
-}
-```
+    myproject.elemproj
+    |-index.html
+    |-styles.css
+    |-funny_dog_picture.jpg
+    |-scripts.js
