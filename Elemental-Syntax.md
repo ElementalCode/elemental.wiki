@@ -13,11 +13,11 @@ Its parameters are as follows:
 * `()`: an input into which users can drag a `([ v] = [])` block to set an attribute
 * `+`: a button to expand the number of attribute inputs 
 
-###Save Format
+##Save Format
 
 This is the the Work Space Format. It's how Elemental will store the code while it's in development.
 
-# Boilerplate stuff
+### Boilerplate stuff
 [This](http://scratchblocks.github.io/#html%20%3A%3A%20hat%20events%0Ahead%20%3A%3A%20cstart%20control%0A%2F%2F%20stuff%0Abody%20%3A%3A%20celse%0A%2F%2F%20stuff%0A%3A%3Acend%20cap) becomes this:
 
 ```
