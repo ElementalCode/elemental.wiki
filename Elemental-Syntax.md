@@ -45,7 +45,7 @@ And of course, the element selectors themselves:
 * `(elements with [] ◀ ▶)` (the arrows indicate a BYOB-style expandable list)
 * `(() when [hovering over it v])`
 * `(the pseudoelement [after v] ())`
-* `(() that are [before/after/directly inside v] ())`
+* `(() that are [before/after v] ())`
 
 ###Properties Category
 Each CSS property gets its own stack block, which follows the format `width []`. As a rule of thumb, "families" of properties (like background/background-color/etc) receive one property block with their shorthand property name.
