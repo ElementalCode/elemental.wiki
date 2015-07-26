@@ -21,13 +21,14 @@ Its parameters are as follows:
 The Element blocks have one of 2 shapes, depending on whether or not they can contain other elements: `cstart` and `stack`. Additionally, the special `html` block is a combination `cstart/hat` because it is the outermost element in a webpage and therefore cannot be stacked.
 
 The following Element blocks have the `cstart` shape:
-* `head`
 * `body`
 * `div`
+* `head`
 * `span`
 * etc...
 
 The following Element blocks have the `stack` shape:
+* `br`
 * `img`
 * `input`
 
@@ -36,16 +37,19 @@ The Selectors category contains all of the CSS-related blocks that don't fall in
 * `CSS for () :: hat`: CSS selectors are dropped into the input to select what element[s] are affected. Then, properties are stacked below.
 
 And of course, the element selectors themselves:
-* `(() and ())`
-* `(not ())`
-* `(class [ v])` the input is a combo box (combination text input and dropdown) containing classes used in the project
-* `(id [ v])` same deal as above
-* `(elements of type [div v])`
-* `(elements of type [div v] with [])`
-* `(elements with [] ◀ ▶)` (the arrows indicate a BYOB-style expandable list)
-* `(() when [hovering over it v])`
-* `(the pseudoelement [after v] ())`
-* `(() that are [before/after v] ())`
+
+|    Block                              | CSS equivalent | Comments |
+| :------------------------------------ | :------------: | :------- |
+| `(() and ())`                         | `,`            |          |
+| `(not ())`                            | `:not()`       |          |
+| `(class [ v])`                        | `.foo`         | `[ v]` is a combo box containing classes from the project |
+| `(id [ v])`                           | `#foo`         | same deal as above |
+| `(elements of type [div v])`          | `div`          |          |
+| `(elements of type [div v] with [] ◀ ▶)` | `div.foo`      | element joined to something without a space. BYOB-style expandable list |
+| `(elements with [] ◀ ▶)`              | `.foo.bar`     | Again no spaces. BYOB-style expandable list |
+| `(() when [hovering over it v])`      | `:hover`       | see [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes) for a list of pseudo-classes |
+| `(the pseudoelement [after v] ())`    | `::after`      | see [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-elements) for a list of pseudoelements |
+| `(() that are [before/after v] ())`   | `div > div `   | ???      |
 
 ###Properties Category
 Each CSS property gets its own stack block, which follows the format `width []`. As a rule of thumb, "families" of properties (like background/background-color/etc) receive one property block with their shorthand property name.
