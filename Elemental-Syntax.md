@@ -3,8 +3,13 @@ _This article uses unformatted scratchblocks syntax to show how blocks will look
 This page will provide a unified syntax for Elemental, based on conversations being held in [the forums](https://scratch.mit.edu/discuss/topic/134554/). Go there or open an issue to voice your opinion on any potential changes here.
 ## Block Definitions
 The blocks are sorted into 3 categories. The first, Elements, appears when editing an HTML file. The other 2, Selectors and Properties, appear when editing a CSS file.
+
 ###Elements Category
-The Elements category contains a large number of nearly-identical blocks that represent HTML elements. An element block is the basic piece in the construction of any website in Elemental. It looks something like this:
+The Elements category contains 2 blocks that are not technically "Elements":
+* the `text []` block, which has a `stack` shape and can be used to insert text anywhere into any `cstart`-shaped element.
+* the `([ v] = [])` block, which is used to set HTML attributes. The left side is a searchable dropdown containing available attributes (I assume a combobox with autofill), and the right side is a plain text input. This block has a `reporter` shape.
+
+Beyond these 2, the Elements category contains a large number of nearly-identical blocks that represent HTML elements. They look like this:
 
 `▾ div () ◀ ▶ :: cstart`
 
@@ -25,10 +30,6 @@ The following Element blocks have the `cstart` shape:
 The following Element blocks have the `stack` shape:
 * `img`
 * `input`
-
-The Elements category contains 2 other blocks:
-* the `text []` block, which has a `stack` shape and can be used to insert text anywhere into any `cstart`-shaped element.
-* the `([ v] = [])` block, which is used to set HTML attributes. The left side is a searchable dropdown containing available attributes (I assume a combobox with autofill), and the right side is a plain text input. This block has a `reporter` shape.
 
 ###Selectors Category
 The Selectors category contains all of the CSS-related blocks that don't fall into the Properties category:
