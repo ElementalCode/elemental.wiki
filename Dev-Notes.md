@@ -10,19 +10,27 @@ It should be impossible, with Elemental, to write code that is difficult to read
 
 ## UI - User Interface
 ### Colors
-The main theme colors of Elemental are **Green** and **Black** (or, more specifically, a dark grey). Here are the color codes to use in design:
+The main theme colors of Elemental are **Seafoam Green** and **Slate** (a dark gray with a bluish tint). Here are the color codes to use in design:
 
-**Green:**  
-Light - `#2ecc71`, `rgb(46,204,113)`
+**Seafoam Green:**  
+Hex: `#42BA92`
+Rgb: `rgb(66,186,146)`
 
-Dark - `#27AE60`, `rgb(39,174,96)`
+**Slate:**  
+Hex: `#444C54`
+Rgb: rgb(68,76,84)
 
-Extra Dark - `#3D7555`, `rgb(61,117,85)`
+**Additional Colors:**  
+White - `#fff`, `rgb(255,255,255)`  
+Dark Slate - `#252E35`, `rgb(37,46,53)`  
+Slate Texture:
+![image](http://elementalcode.github.io/Elemental/img/diagonalTexture.png)
+This image, used in conjunction with this css:
+```
+background: url([IMG URL]);
+background: linear-gradient(rgba(68,76,84, 0.6), rgba(68,76,84, 0.6)), url([IMG URL]);
+```
 
-**Dark Grey:**  
-Regular - `#323232`, `rgb(50,50,50)`
-
-Extra Dark - `#1D1E1A`, `rgb(29,30,26)`
 
 ## BTS - Behind the Scenes
 ### Code Structure / Style Guide
