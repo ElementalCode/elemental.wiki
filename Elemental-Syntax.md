@@ -33,8 +33,7 @@ Each HTML attribute has one corresponding `reporter`-shaped block that can be dr
 
 ###Selectors Category
 The Selectors category contains all of the CSS-related blocks that don't fall into the Properties category:
-* `CSS :: cstart/hat`: the container for each CSS file
-* `select () :: cstart`: this c-block contains the properties for the element[s] selected
+* `CSS for () :: hat`: CSS selectors are dropped into the input to select what element[s] are affected. Then, properties are stacked below.
 
 And of course, the element selectors themselves:
 * `(() and ())`
