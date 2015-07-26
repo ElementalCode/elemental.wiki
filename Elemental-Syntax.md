@@ -29,6 +29,7 @@ The following Element blocks have the `stack` shape:
 The Elements category also contains the `text []` block, which has a `stack` shape and can be used to insert text anywhere into any `cstart`-shaped element.
 
 ###Attributes Category
+Each HTML attribute has one corresponding `reporter`-shaped block that can be dragged into the slots in Element blocks. They look like this: `(style [])`.
 
 ###Selectors Category
 The Selectors category contains all of the CSS-related blocks that don't fall into the Properties category:
