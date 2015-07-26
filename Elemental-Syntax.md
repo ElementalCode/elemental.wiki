@@ -2,7 +2,7 @@ _This article uses unformatted scratchblocks syntax to show how blocks will look
 
 This page will provide a unified syntax for Elemental, based on conversations being held in [the forums](https://scratch.mit.edu/discuss/topic/134554/). Go there or open an issue to voice your opinion on any potential changes here.
 ## Block Definitions
-The blocks are sorted into 3 categories. The firss, Elements, appears when editing an HTML file. The other 2, Selectors and Properties, appear when editing a CSS file.
+The blocks are sorted into 3 categories. The first, Elements, appears when editing an HTML file. The other 2, Selectors and Properties, appear when editing a CSS file.
 ###Elements Category
 The Elements category contains a large number of nearly-identical blocks that represent HTML elements. An element block is the basic piece in the construction of any website in Elemental. It looks something like this:
 
