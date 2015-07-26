@@ -51,7 +51,7 @@ Each CSS property gets its own stack block, which follows the format `width []`.
 
 Properties that can be set to a color have 2 inputs, a text input and a Scratch-style color picker. When one of these is changed, the other updates to reflect the change (except if the text input is set to something other than a color, in which case the color picker will display a graphic indicating that a preview isn't available).
 
-To ensure legacy compatibility, upon export certain properties may appear multiple times in the code with vendor prefixes.
+To ensure legacy browser compatibility, upon export certain properties may appear multiple times in the code with vendor prefixes.
 
 ##Save Format
 
