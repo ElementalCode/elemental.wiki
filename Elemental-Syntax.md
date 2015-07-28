@@ -49,7 +49,7 @@ And of course, the element selectors themselves:
 
 |    Block                              | CSS equivalent | Comments |
 | :------------------------------------ | :------------: | :------- |
-| `(() and ())`                         | `,`            |          |
+| `(() and ())`                         | `,`            | Comma should only be the outermost level, maybe instead use a BYOB-style list in the hatblock? |
 | `(not ())`                            | `:not()`       |          |
 | `(class [ v])`                        | `.foo`         | `[ v]` is a combo box containing classes from the project |
 | `(id [ v])`                           | `#foo`         | same deal as above |
@@ -58,7 +58,7 @@ And of course, the element selectors themselves:
 | `(elements with [] ◀ ▶)`              | `.foo.bar`     | Again no spaces. BYOB-style expandable list |
 | `(() when [hovering over it v])`      | `:hover`       | see [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes) for a list of pseudo-classes |
 | `(the pseudoelement [after v] ())`    | `::after`      | see [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-elements) for a list of pseudoelements |
-| `(() that are [before/after v] ())`   | `div > div `   | ???      |
+| `(() that are [before/after v] ())`   | `div > div `   | There is no before/after selector, just direct child |
 
 ###Properties Category
 Each CSS property gets its own stack block, which follows the format `width []`. As a rule of thumb, "families" of properties (like background/background-color/etc) receive one property block with their shorthand property name.
