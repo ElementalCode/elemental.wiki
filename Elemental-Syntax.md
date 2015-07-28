@@ -61,11 +61,12 @@ Properties that can be set to a color have 2 inputs, a text input and a Scratch-
 To ensure legacy browser compatibility, upon export certain properties may appear multiple times in the code with vendor prefixes.
 
 ###Advanced Mode
-When Advanced Mode is enabled, the following changes:
-* Elements: `cstart` blocks have closing tags in their "feet"
-* Elements: the `>` of the opening tags appears after the attributes list
-* Elements: `([ v] = [])` is renamed to `([ v] =" [] ")`
-* `comment []` displays as `<!-- [] -->` in the HTML editor and to `/* [] */` in the CSS editor.
+When Advanced Mode is enabled, the `comment []` block displays as `<!-- [] -->` in the HTML editor and as `/* [] */` in the CSS editor.
+
+**Elements**
+* `cstart` blocks have closing tags in their "feet"
+* Element blocks change to `▾ <div () ◀ ▶ >`
+* `([ v] = [])` is renamed to `([ v] =" [] ")`
 
 Additionally, some more advanced Element blocks become available:
 * some table-related elements: `tbody`, `caption`, `colgroup`, `thead` and `tfoot`
