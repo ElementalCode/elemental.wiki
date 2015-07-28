@@ -82,6 +82,7 @@ Additionally, some more advanced Element blocks become available:
 * the other selectors are renamed as closely as possible to their CSS equivalents listed above
 
 **Properties**
+
 Property blocks change to `width: [] ;`
 
 ##Save Format
