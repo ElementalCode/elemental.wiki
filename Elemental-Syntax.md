@@ -61,15 +61,28 @@ Properties that can be set to a color have 2 inputs, a text input and a Scratch-
 To ensure legacy browser compatibility, upon export certain properties may appear multiple times in the code with vendor prefixes.
 
 ###Advanced Mode
+Advanced mode serves 2 functions: it changes how blocks are displayed so that they read exactly as the generated code would. It also enables new blocks that aren't usually necessary for basic sites.
 When Advanced Mode is enabled, the `comment []` block displays as `<!-- [] -->` in the HTML editor and as `/* [] */` in the CSS editor.
 
 **Elements**
-* `cstart` blocks have closing tags in their "feet"
-* Element blocks change to `▾ <div () ◀ ▶ >`
+* Element blocks change to `▾ <div () ◀ ▶ >` for `cstart` blocks and `▾ <img () ◀ ▶ />` for `stack` blocks
+* `cstart` Element blocks have closing tags in their "feet"
 * `([ v] = [])` is renamed to `([ v] =" [] ")`
 
 Additionally, some more advanced Element blocks become available:
-* some table-related elements: `tbody`, `caption`, `colgroup`, `thead` and `tfoot`
+* `style []`?
+* `script` and `noscript`?
+* `tbody`, `caption`, `col`, `colgroup`, `thead` and `tfoot`
+* `map` and `area`
+* `datalist`, `fieldset`, `keygen`, `legend`, `meter`
+* perhaps some depreciated elements
+
+**Selectors**
+* `CSS for ()` is renamed to `() {` (the closing bracket is implied)
+* the other selectors are renamed as closely as possible to their CSS equivalents listed above
+
+**Properties**
+Property blocks change to `width: [] ;`
 
 ##Save Format
 
