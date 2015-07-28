@@ -5,9 +5,10 @@ This page will provide a unified syntax for Elemental, based on conversations be
 The blocks are sorted into 3 categories. The first, Elements, appears when editing an HTML file. The other 2, Selectors and Properties, appear when editing a CSS file.
 
 ###Elements Category
-The Elements category contains 2 blocks that are not technically "Elements":
+The Elements category contains 3 blocks that are not technically "Elements":
 * the `text []` block, which has a `stack` shape and can be used to insert text anywhere into any `cstart`-shaped element.
 * the `([ v] = [])` block, which is used to set HTML attributes. The left side is a searchable dropdown containing available attributes (I assume a combobox with autofill), and the right side is a plain text input. This block has a `reporter` shape.
+* the `comment []` block, a `stack` block in a neutral color. Also available in the CSS blocks.
 
 Beyond these 2, the Elements category contains a large number of nearly-identical blocks that represent HTML elements. They look like this:
 
@@ -32,18 +33,10 @@ The following Element blocks have the `stack` shape:
 * `img`
 * `input`
 
-####Advanced Mode
-When Advanced Mode is enabled, Element blocks display more closely to the way they'd appear in HTML:
-* `cstart` blocks have closing tags in their "feet"
-* the `>` of the opening tags appears after the attributes list
-* `([ v] = [])` is renamed to `([ v] =" [] ")`
-
-Additionally, some more advanced Element blocks become available:
-* some table-related elements: `tbody`, `caption`, `colgroup`, `thead` and `tfoot`
-
 ###Selectors Category
 The Selectors category contains all of the CSS-related blocks that don't fall into the Properties category:
 * `CSS for () :: hat`: CSS selectors are dropped into the input to select what element[s] are affected. Then, properties are stacked below.
+* the `comment []` block, a `stack` block in a neutral color. Also available in the HTML blocks.
 
 And of course, the element selectors themselves:
 
@@ -66,6 +59,16 @@ Each CSS property gets its own stack block, which follows the format `width []`.
 Properties that can be set to a color have 2 inputs, a text input and a Scratch-style color picker. When one of these is changed, the other updates to reflect the change (except if the text input is set to something other than a color, in which case the color picker will display a graphic indicating that a preview isn't available).
 
 To ensure legacy browser compatibility, upon export certain properties may appear multiple times in the code with vendor prefixes.
+
+###Advanced Mode
+When Advanced Mode is enabled, the following changes:
+* Elements: `cstart` blocks have closing tags in their "feet"
+* Elements: the `>` of the opening tags appears after the attributes list
+* Elements: `([ v] = [])` is renamed to `([ v] =" [] ")`
+* `comment []` displays as `<!-- [] -->` in the HTML editor and to `/* [] */` in the CSS editor.
+
+Additionally, some more advanced Element blocks become available:
+* some table-related elements: `tbody`, `caption`, `colgroup`, `thead` and `tfoot`
 
 ##Save Format
 
