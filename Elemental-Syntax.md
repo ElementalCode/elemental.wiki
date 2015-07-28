@@ -32,6 +32,15 @@ The following Element blocks have the `stack` shape:
 * `img`
 * `input`
 
+####Advanced Mode
+When Advanced Mode is enabled, Element blocks display more closely to the way they'd appear in HTML:
+* `cstart` blocks have closing tags in their "feet"
+* the `>` of the opening tags appears after the attributes list
+* `([ v] = [])` is renamed to `([ v] =" [] ")`
+
+Additionally, some more advanced Element blocks become available:
+* some table-related elements: `tbody`, `caption`, `colgroup`, `thead` and `tfoot`
+
 ###Selectors Category
 The Selectors category contains all of the CSS-related blocks that don't fall into the Properties category:
 * `CSS for () :: hat`: CSS selectors are dropped into the input to select what element[s] are affected. Then, properties are stacked below.
