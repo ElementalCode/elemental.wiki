@@ -2,15 +2,16 @@ _This article uses something like scratchblocks syntax to show how blocks will l
 
 This page will provide a unified syntax for Elemental, based on conversations being held in [the forums](https://scratch.mit.edu/discuss/topic/134554/). Go there or open an issue to voice your opinion on any potential changes here.
 ## Block Definitions
-Different kinds of blocks appear depending on whether you're editing an HTML file or a CSS file. When editing an HTML file, the blocks are sorted into 8 palates: Metadata, Sections, Content, Text, Media, Tables, and Forms. When Advanced Mode is on, a 9th palate, Experimental, appears. When editing a CSS file, blocks are sorted into 2 categories: Selectors and Properties.
+Different kinds of blocks appear depending on whether you're editing an HTML file or a CSS file. When editing an HTML file, the blocks are sorted into 9 palates: Controls, Metadata, Sections, Content, Text, Media, Tables, and Forms. When Advanced Mode is on, a 10th palate, Experimental, appears. When editing a CSS file, blocks are sorted into 2 categories: Selectors and Properties.
+
+The `comment []` block, a `stack` block in a neutral color, is available in both editors by right-clicking in the scripts area.
 
 ###HTML Categories
-The HTML side contains 3 blocks that are not elements and don't fall into any of the other categories:
+The HTML side contains 2 blocks that are not elements and appear in the Controls palate:
 * the `text []` block, which has a `stack` shape and can be used to insert text anywhere into any `c`-shaped element. Its content is escaped to prevent conflicts with the blocks or malicious usage of Elemental.
 * the `([ v] = [])` block, which is used to set HTML attributes. The left side is a searchable dropdown containing available attributes (I assume a combobox with autofill), and the right side is a plain text input. This block has a `reporter` shape.
-* the `comment []` block, a `stack` block in a neutral color. Also available in the CSS blocks.
 
-Beyond these 3, Elemental contains a large number of nearly-identical blocks that represent HTML elements. They look like this:
+Beyond these 2, Elemental contains a large number of nearly-identical blocks that represent HTML elements. They look like this:
 
 `▾ div () ◀ ▶ :: c`
 
@@ -138,7 +139,6 @@ The Element blocks have one of 2 shapes, depending on whether or not they can co
 ###Selectors Category
 The Selectors category contains all of the CSS-related blocks that don't fall into the Properties category:
 * `CSS for () ◀ ▶ :: hat`: CSS selectors are dropped into the input to select what element[s] are affected. Then, properties are stacked below. BYOB-style expandable list is comma-separated to reflect CSS syntax
-* the `comment []` block, a `stack` block in a neutral color. Also available in the HTML blocks.
 
 And of course, the element selectors themselves:
 
