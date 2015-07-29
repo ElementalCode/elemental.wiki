@@ -2,15 +2,15 @@ _This article uses something like scratchblocks syntax to show how blocks will l
 
 This page will provide a unified syntax for Elemental, based on conversations being held in [the forums](https://scratch.mit.edu/discuss/topic/134554/). Go there or open an issue to voice your opinion on any potential changes here.
 ## Block Definitions
-The blocks are sorted into 3 categories. The first, Elements, appears when editing an HTML file. The other 2, Selectors and Properties, appear when editing a CSS file.
+Different kinds of blocks appear depending on whether you're editing an HTML file or a CSS file. When editing an HTML file, the blocks are sorted into 8 palates: Metadata, Sections, Content, Text, Media, Tables, and Forms. When Advanced Mode is on, a 9th palate, Experimental, appears. When editing a CSS file, blocks are sorted into 2 categories: Selectors and Properties.
 
-###Elements Category
-The Elements category contains 3 blocks that are not technically "Elements":
+###HTML Categories
+The HTML side contains 3 blocks that are not elements and don't fall into any of the the other categories:
 * the `text []` block, which has a `stack` shape and can be used to insert text anywhere into any `c`-shaped element.
 * the `([ v] = [])` block, which is used to set HTML attributes. The left side is a searchable dropdown containing available attributes (I assume a combobox with autofill), and the right side is a plain text input. This block has a `reporter` shape.
 * the `comment []` block, a `stack` block in a neutral color. Also available in the CSS blocks.
 
-Beyond these 2, the Elements category contains a large number of nearly-identical blocks that represent HTML elements. They look like this:
+Beyond these 3, Elemental contains a large number of nearly-identical blocks that represent HTML elements. They look like this:
 
 `▾ div () ◀ ▶ :: c`
 
@@ -19,19 +19,121 @@ Its parameters are as follows:
 * `()`: an input into which users can drag the `([ v] = [])` block to set attributes
 * `◀ ▶`: a button to expand the number of attribute inputs, a la BYOB
 
-The Element blocks have one of 2 shapes, depending on whether or not they can contain other elements: `c` and `stack`. Additionally, the special `html` block is a `hat` because it is the outermost element in a webpage and therefore begins the stack.
+The Element blocks have one of 2 shapes, depending on whether or not they can contain other elements: `c` and `stack`. Unless otherwise specified, Element blocks are only `stack`-shaped if they must remain empty (like `img` or `br`). The special `html` block is a `hat` because it is the outermost element in a webpage and therefore begins the stack. Here each block is listed by category:
 
-The following Element blocks have the `c` shape:
-* `body`
-* `div`
+####Metadata
+* `html` (`hat`)
 * `head`
-* `span`
-* etc...
+* `body`
+* `title`
+* `link`
+* `meta`
+* `style`
+* `script`
+* `noscript`
+* `base`
 
-The following Element blocks have the `stack` shape:
+####Sections
+* `h1` through `h6`
+* `hgroup`
+* `header`
+* `footer`
+* `section`
+* `article`
+* `nav`
+* `address`
+
+####Content
+* `p`
+* `div`
+* `ol`
+* `ul`
+* `li`
+* `pre`
+* `hr`
+* `dl`
+* `dd`
+* `dt`
+* `figure`
+* `figcation`
+* `details`
+* `dialog`
+* `menu`
+* `menuitem`
+* `summary`
+
+####Text
+* `b`
+* `i`
+* `span`
+* `a`
 * `br`
+* `wbr`
+* `small`
+* `sub`
+* `sup`
+* `strong`
+* `code`
+* `abbr`
+* `em`
+* `cite`
+* `q`
+* `dfn`
+* `time`
+* `var`
+* `samp`
+* `kbd`
+* `mark`
+* `ruby`
+* `rp`
+* `rt`
+* `bdo`
+* `del`
+* `ins`
+
+####Media
+* `area`
+* `audio`
 * `img`
+* `map`
+* `track`
+* `video`
+* `canvas`
+* `embed`
+* `iframe`
+* `object`
+* `param`
+* `source`
+
+####Tables
+* `table`
+* `tr`
+* `th`
+* `td`
+* `caption`
+* `col`
+* `colgroup`
+* `tbody`
+* `tfoot`
+* `thead`
+
+
+####Forms
+* `form`
+* `label`
 * `input`
+* `button`
+* `textarea`
+* `progress`
+* `select`
+* `datalist`
+* `fieldset`
+* `keygen`
+* `leged`
+* `meter`
+* `option`
+* `optgroup`
+* `output`
 
 ###Selectors Category
 The Selectors category contains all of the CSS-related blocks that don't fall into the Properties category:
@@ -80,7 +182,7 @@ Additionally, some more advanced Element blocks become available:
 
 ####Selectors
 * `CSS for ()` is renamed to `() {` (the closing bracket is implied)
-* the other selectors are renamed as closely as possible to their CSS equivalents listed above
+* the other selectors are renamed as closely as possible to their CSS equivalents listed in the table above
 
 ####Properties
 Property blocks change to `width: [] ;`
