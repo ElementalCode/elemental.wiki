@@ -18,7 +18,7 @@ Rgb: `rgb(66,186,146)`
 
 **Slate:**  
 Hex: `#444C54`
-Rgb: rgb(68,76,84)
+Rgb: `rgb(68,76,84)`
 
 **Additional Colors:**  
 White - `#fff`, `rgb(255,255,255)`  
