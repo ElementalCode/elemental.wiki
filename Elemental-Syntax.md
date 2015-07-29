@@ -1,4 +1,4 @@
-_This article uses unformatted scratchblocks syntax to show how blocks will look._
+_This article uses something like scratchblocks syntax to show how blocks will look._
 
 This page will provide a unified syntax for Elemental, based on conversations being held in [the forums](https://scratch.mit.edu/discuss/topic/134554/). Go there or open an issue to voice your opinion on any potential changes here.
 ## Block Definitions
@@ -6,22 +6,22 @@ The blocks are sorted into 3 categories. The first, Elements, appears when editi
 
 ###Elements Category
 The Elements category contains 3 blocks that are not technically "Elements":
-* the `text []` block, which has a `stack` shape and can be used to insert text anywhere into any `cstart`-shaped element.
+* the `text []` block, which has a `stack` shape and can be used to insert text anywhere into any `c`-shaped element.
 * the `([ v] = [])` block, which is used to set HTML attributes. The left side is a searchable dropdown containing available attributes (I assume a combobox with autofill), and the right side is a plain text input. This block has a `reporter` shape.
 * the `comment []` block, a `stack` block in a neutral color. Also available in the CSS blocks.
 
 Beyond these 2, the Elements category contains a large number of nearly-identical blocks that represent HTML elements. They look like this:
 
-`▾ div () ◀ ▶ :: cstart`
+`▾ div () ◀ ▶ :: c`
 
 Its parameters are as follows:
-* `▾`: a chevron button, which is used to collapse or uncollapse the contents of the element if it has the `cstart` shape (see below)
+* `▾`: a chevron button, which is used to collapse or uncollapse the contents of the element if it has the `c` shape (see below)
 * `()`: an input into which users can drag the `([ v] = [])` block to set attributes
 * `◀ ▶`: a button to expand the number of attribute inputs, a la BYOB
 
-The Element blocks have one of 2 shapes, depending on whether or not they can contain other elements: `cstart` and `stack`. Additionally, the special `html` block is a combination `cstart/hat` because it is the outermost element in a webpage and therefore cannot be stacked.
+The Element blocks have one of 2 shapes, depending on whether or not they can contain other elements: `c` and `stack`. Additionally, the special `html` block is a combination `c/hat` because it is the outermost element in a webpage and therefore cannot be stacked.
 
-The following Element blocks have the `cstart` shape:
+The following Element blocks have the `c` shape:
 * `body`
 * `div`
 * `head`
@@ -65,8 +65,8 @@ Advanced mode serves 2 functions: it changes how blocks are displayed so that th
 When Advanced Mode is enabled, the `comment []` block displays as `<!-- [] -->` in the HTML editor and as `/* [] */` in the CSS editor.
 
 ####Elements
-* Element blocks change to `▾ <div () ◀ ▶ >` for `cstart` blocks and `▾ <img () ◀ ▶ />` for `stack` blocks
-* `cstart` Element blocks have closing tags in their "feet"
+* Element blocks change to `▾ <div () ◀ ▶ >` for `c` blocks and `▾ <img () ◀ ▶ />` for `stack` blocks
+* `c` Element blocks have closing tags in their "feet"
 * `([ v] = [])` is renamed to `([ v] =" [] ")`
 
 Additionally, some more advanced Element blocks become available:
