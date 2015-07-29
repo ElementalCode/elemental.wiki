@@ -6,7 +6,7 @@ Different kinds of blocks appear depending on whether you're editing an HTML fil
 
 ###HTML Categories
 The HTML side contains 3 blocks that are not elements and don't fall into any of the other categories:
-* the `text []` block, which has a `stack` shape and can be used to insert text anywhere into any `c`-shaped element.
+* the `text []` block, which has a `stack` shape and can be used to insert text anywhere into any `c`-shaped element. Its content is escaped to prevent conflicts with the blocks or malicious usage of Elemental.
 * the `([ v] = [])` block, which is used to set HTML attributes. The left side is a searchable dropdown containing available attributes (I assume a combobox with autofill), and the right side is a plain text input. This block has a `reporter` shape.
 * the `comment []` block, a `stack` block in a neutral color. Also available in the CSS blocks.
 
