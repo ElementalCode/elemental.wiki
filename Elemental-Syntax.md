@@ -137,7 +137,7 @@ The Element blocks have one of 2 shapes, depending on whether or not they can co
 
 ###Selectors Category
 The Selectors category contains all of the CSS-related blocks that don't fall into the Properties category:
-* `CSS for (), () ◀ ▶ :: hat`: CSS selectors are dropped into the input to select what element[s] are affected. Then, properties are stacked below. BYOB-style expandable list is comma-separated to reflect CSS syntax
+* `CSS for () ◀ ▶ :: hat`: CSS selectors are dropped into the input to select what element[s] are affected. Then, properties are stacked below. BYOB-style expandable list is comma-separated to reflect CSS syntax
 * the `comment []` block, a `stack` block in a neutral color. Also available in the HTML blocks.
 
 And of course, the element selectors themselves:
@@ -171,17 +171,13 @@ When Advanced Mode is enabled, the `comment []` block displays as `<!-- [] -->` 
 * `([ v] = [])` is renamed to `([ v] =" [] ")`
 
 Additionally, some more advanced Element blocks become available:
-* `style []`?
-* `script` and `noscript`?
-* `tbody`, `caption`, `col`, `colgroup`, `thead` and `tfoot`
-* `map` and `area`
-* `datalist`, `fieldset`, `keygen`, `legend`, `meter`
-* perhaps some depreciated elements
+* depreciated and web-components elements as listed [on MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element) appear under a new palate marked Experimental
 * perhaps an Element block with a text input for custom tags
 
 ####Selectors
-* `CSS for ()` is renamed to `() {` (the closing bracket is implied)
+* `CSS for () ◀ ▶` is renamed to `() ◀ ▶ {` (the closing bracket is implied)
 * the other selectors are renamed as closely as possible to their CSS equivalents listed in the table above
+* note that the arguments for the direct child selector should be flipped back if possible
 
 ####Properties
 Property blocks change to `width: [] ;`
