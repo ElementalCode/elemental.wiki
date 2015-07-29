@@ -5,7 +5,7 @@ This page will provide a unified syntax for Elemental, based on conversations be
 Different kinds of blocks appear depending on whether you're editing an HTML file or a CSS file. When editing an HTML file, the blocks are sorted into 8 palates: Metadata, Sections, Content, Text, Media, Tables, and Forms. When Advanced Mode is on, a 9th palate, Experimental, appears. When editing a CSS file, blocks are sorted into 2 categories: Selectors and Properties.
 
 ###HTML Categories
-The HTML side contains 3 blocks that are not elements and don't fall into any of the the other categories:
+The HTML side contains 3 blocks that are not elements and don't fall into any of the other categories:
 * the `text []` block, which has a `stack` shape and can be used to insert text anywhere into any `c`-shaped element.
 * the `([ v] = [])` block, which is used to set HTML attributes. The left side is a searchable dropdown containing available attributes (I assume a combobox with autofill), and the right side is a plain text input. This block has a `reporter` shape.
 * the `comment []` block, a `stack` block in a neutral color. Also available in the CSS blocks.
