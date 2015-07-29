@@ -137,14 +137,13 @@ The Element blocks have one of 2 shapes, depending on whether or not they can co
 
 ###Selectors Category
 The Selectors category contains all of the CSS-related blocks that don't fall into the Properties category:
-* `CSS for () :: hat`: CSS selectors are dropped into the input to select what element[s] are affected. Then, properties are stacked below.
+* `CSS for (), () ◀ ▶ :: hat`: CSS selectors are dropped into the input to select what element[s] are affected. Then, properties are stacked below. BYOB-style expandable list is comma-separated to reflect CSS syntax
 * the `comment []` block, a `stack` block in a neutral color. Also available in the HTML blocks.
 
 And of course, the element selectors themselves:
 
 |    Block                              | CSS equivalent | Comments |
 | :------------------------------------ | :------------: | :------- |
-| `(() and ())`                         | `,`            | Comma should only be the outermost level, maybe instead use a BYOB-style list in the hatblock? |
 | `(not ())`                            | `:not()`       |          |
 | `(class [ v])`                        | `.foo`         | `[ v]` is a combo box containing classes from the project |
 | `(id [ v])`                           | `#foo`         | same deal as above |
@@ -153,7 +152,7 @@ And of course, the element selectors themselves:
 | `(elements with [] ◀ ▶)`              | `.foo.bar`     | Again no spaces. BYOB-style expandable list |
 | `(() when [hovering over it v])`      | `:hover`       | see [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes) for a list of pseudo-classes |
 | `(the pseudoelement [after v] ())`    | `::after`      | see [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-elements) for a list of pseudoelements |
-| `(() that are [before/after v] ())`   | `div > div `   | There is no before/after selector, just direct child |
+| `(() that are inside ())`             | `div > div `   | first and second args should be flipped |
 
 ###Properties Category
 Each CSS property gets its own stack block, which follows the format `width []`. As a rule of thumb, "families" of properties (like background/background-color/etc) receive one property block with their shorthand property name.
