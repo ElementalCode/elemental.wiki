@@ -19,7 +19,7 @@ Its parameters are as follows:
 * `()`: an input into which users can drag the `([ v] = [])` block to set attributes
 * `◀ ▶`: a button to expand the number of attribute inputs, a la BYOB
 
-The Element blocks have one of 2 shapes, depending on whether or not they can contain other elements: `c` and `stack`. Additionally, the special `html` block is a combination `c/hat` because it is the outermost element in a webpage and therefore cannot be stacked.
+The Element blocks have one of 2 shapes, depending on whether or not they can contain other elements: `c` and `stack`. Additionally, the special `html` block is a `hat` because it is the outermost element in a webpage and therefore begins the stack.
 
 The following Element blocks have the `c` shape:
 * `body`
@@ -66,7 +66,7 @@ When Advanced Mode is enabled, the `comment []` block displays as `<!-- [] -->` 
 
 ####Elements
 * Element blocks change to `▾ <div () ◀ ▶ >` for `c` blocks and `▾ <img () ◀ ▶ />` for `stack` blocks
-* `c` Element blocks have closing tags in their "feet"
+* `c` Element blocks have closing tags in their "feet" (implied for the `html` block)
 * `([ v] = [])` is renamed to `([ v] =" [] ")`
 
 Additionally, some more advanced Element blocks become available:
