@@ -13,7 +13,7 @@ The HTML side contains 2 blocks that are not elements and appear in the Controls
 
 Beyond these 2, Elemental contains a large number of nearly-identical blocks that represent HTML elements. They look like this:
 
-`▾ div () ◀ ▶ :: c`
+`▾ div () ◀ ▶`
 
 Its parameters are as follows:
 * `▾`: a chevron button, which is used to collapse or uncollapse the contents of the element if it has the `c` shape (see below)
