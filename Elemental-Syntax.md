@@ -152,7 +152,7 @@ And of course, the element selectors themselves:
 | `(elements with [] ◀ ▶)`              | `.foo.bar`     | Again no spaces. BYOB-style expandable list |
 | `(() when [hovering over it v])`      | `:hover`       | see [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes) for a list of pseudo-classes |
 | `(the pseudoelement [after v] ())`    | `::after`      | see [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-elements) for a list of pseudoelements |
-| `(() that are inside ())`             | `div > div `   | first and second args should be flipped |
+| `(() that are [inside v] ())`         | directly inside: `div > div `, inside: `div div` | first and second args should be flipped |
 
 ###Properties Category
 Each CSS property gets its own stack block, which follows the format `width []`. As a rule of thumb, "families" of properties (like background/background-color/etc) receive one property block with their shorthand property name.
