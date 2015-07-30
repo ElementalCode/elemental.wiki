@@ -56,7 +56,7 @@ The Element blocks have one of 2 shapes, depending on whether or not they can co
 * `dd`
 * `dt`
 * `figure`
-* `figcation`
+* `figcaption`
 * `details`
 * `dialog`
 * `menu`
@@ -130,7 +130,7 @@ The Element blocks have one of 2 shapes, depending on whether or not they can co
 * `datalist`
 * `fieldset`
 * `keygen`
-* `leged`
+* `legend`
 * `meter`
 * `option`
 * `optgroup`
