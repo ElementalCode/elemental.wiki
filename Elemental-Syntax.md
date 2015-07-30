@@ -26,10 +26,10 @@ The Element blocks have one of 2 shapes, depending on whether or not they can co
 * `html` (`hat`)
 * `head`
 * `body`
-* `title`
+* `title` (make sure to avoid auto-generated whitespace around its contents)
 * `link`
 * `meta`
-* `style`
+* `style` (maybe only available in Advanced Mode, to encourage users to have separate CSS files)
 * `script`
 * `noscript`
 * `base`
@@ -178,6 +178,8 @@ Additionally, some more advanced Element blocks become available:
 * `CSS for () ◀ ▶` is renamed to `() ◀ ▶ {` (the closing bracket is implied)
 * the other selectors are renamed as closely as possible to their CSS equivalents listed in the table above
 * note that the arguments for the direct child selector should be flipped back if possible
+* the `@import []` block becomes available. It cannot be stacked in either direction, so potentially a `hat`-block with an upside-down hat shape on the bottom.
+* media queries: potentially some kind of area that CSS styles can be dragged into.
 
 ####Properties
 Property blocks change to `width: [] ;`
