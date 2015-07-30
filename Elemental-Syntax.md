@@ -172,17 +172,19 @@ When Advanced Mode is enabled, the `comment []` block displays as `<!-- [] -->` 
 
 Additionally, some more advanced Element blocks become available:
 * depreciated and web-components elements as listed [on MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element) appear under a new palate marked Experimental
-* perhaps an Element block with a text input for custom tags
+* the `▾ <[] () ◀ ▶ >` `c`-block becomes available. Its closing tag automatically updates to match the opening tag.
 
 ####Selectors
 * `CSS for () ◀ ▶` is renamed to `() ◀ ▶ {` (the closing bracket is implied)
 * the other selectors are renamed as closely as possible to their CSS equivalents listed in the table above
+* the custom `([])` selector block is unlocked.
 * note that the arguments for the direct child selector should be flipped back if possible
 * the `@import []` block becomes available. It cannot be stacked in either direction, so potentially a `hat`-block with an upside-down hat shape on the bottom.
 * media queries: potentially some kind of area that CSS styles can be dragged into.
 
 ####Properties
-Property blocks change to `width: [] ;`
+* property blocks change to `width: [] ;`
+* the `[] : [] ;` block is unlocked
 
 ##Save Format
 
