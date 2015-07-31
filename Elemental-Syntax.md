@@ -2,6 +2,21 @@ _This article uses something like scratchblocks syntax to show how blocks will l
 
 This page will provide a unified syntax for Elemental. It is intended as a spec for the developers, and should not be depended on as a user's guide. The content of this page is based on conversations being held in [the forums](https://scratch.mit.edu/discuss/topic/134554/). Go there or open an issue to voice your opinion on any potential changes here.
 
+A guide to the syntax used on this page:
+
+| Item    | Explanation                                                                      |
+| ------- | -------------------------------------------------------------------------------- |
+| `hat`   | A block shape. It begins a stack, i.e. blocks can be stacked below it but it can't be stacked under anything else. |
+| `stack` | A block shape. Can be stacked below or above another block.                      |
+| `c`     | A block shape. Can be stacked, and other blocks can be stacked within it.        |
+| `reporter` | A block shape. Can be dragged into `()`-shaped inputs.                        |
+| `(foo)` | A `reporter` block. Can be dragged into `()`-shaped inputs.                      |
+| `▾`     | A chevron button, collapses or uncollapses the contents of a `c`-shaped block.   |
+| `()`    | An input slot for a `reporter` block. **It cannot accept text**, only reporters. |
+| `[]`    | A text input. Cannot accept reporters.                                           |
+| `[ v]`  | A combo box. A text input with a built-in dropdown of suggested content.         |
+| `◀ ▶`   | A BYOB-style expandable list. Whatever input appears before this symbol can be repeated using these buttons. |
+
 ## Block Definitions
 Different kinds of blocks appear depending on whether you're editing an HTML file or a CSS file. When editing an HTML file, the blocks are sorted into 9 palates: Controls, Metadata, Sections, Content, Text, Media, Tables, and Forms. When Advanced Mode is on, a 10th palate, Experimental, appears. When editing a CSS file, blocks are sorted into 2 categories: Selectors and Properties.
 
@@ -19,7 +34,6 @@ Beyond these 2, Elemental contains a large number of nearly-identical blocks tha
 Its parameters are as follows:
 * `▾`: a chevron button, which is used to collapse or uncollapse the contents of the element if it has the `c` shape (see below)
 * `()`: an input into which users can drag the `([ v] = [])` block to set attributes
-* `◀ ▶`: a button to expand the number of attribute inputs, a la BYOB
 
 The Element blocks have one of 2 shapes, depending on whether or not they can contain other elements: `c` and `stack`. Unless otherwise specified, Element blocks are only `stack`-shaped if they must remain empty (like `img` or `br`). The special `html` block is a `hat` because it is the outermost element in a webpage and therefore begins the stack. Here each block is listed by category:
 
@@ -143,7 +157,7 @@ The Selectors category contains all of the CSS-related blocks that don't fall in
 
 And of course, the element selectors themselves:
 
-|    Block                              | CSS equivalent | Comments |
+| Block                                 | CSS equivalent | Comments |
 | :------------------------------------ | :------------: | :------- |
 | `(not ())`                            | `:not()`       |          |
 | `(class [ v])`                        | `.foo`         | `[ v]` is a combo box containing classes from the project |
