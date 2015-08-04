@@ -25,9 +25,8 @@ White - `#fff`, `rgb(255,255,255)`
 Dark Slate - `#252E35`, `rgb(37,46,53)`  
 Slate Texture:
 ![image](http://elementalcode.github.io/Elemental/img/diagonalTexture.png)
-This image, used in conjunction with this css:
+This image, used in conjunction with this CSS:
 ```
-background: url([IMG URL]);
 background: linear-gradient(rgba(68,76,84, 0.6), rgba(68,76,84, 0.6)), url([IMG URL]);
 ```
 
