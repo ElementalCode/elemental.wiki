@@ -1,6 +1,6 @@
 # Dev Notes: Things to remember while contributing to Elemental
 
-The following is a list of things (in no particular order) that every Elemental dev must bear in mind. Be sure to return to this list frequently, as the it will continue to grow and morph over time.
+The following is a list of things (in no particular order) that every Elemental dev must bear in mind. Be sure to return to this list frequently, as it will continue to grow and morph over time.
 
 ## UX - User Experience
 ### Project Goal
