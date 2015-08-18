@@ -40,6 +40,6 @@ In order to keep code consistent accross the entire site, we have decided upon u
 > *Exception*: Alphabetising properties in CSS will not be enforced, as it is time consuming and doesn't contribute greatly to readability. Styles should be organized by grouping similar stuff together (e.g.`.red-button` or `.green-button`)
 
 ### Pushing Code
-Every change created to Elemental (aside from *minor* `readme` tweaks) must be created as a seperate branch. Never commit to a branch unless the code as been tested, and only submit a pull request to `master` once the code is ready for production. ***Never, ever accept your own pull request.*** No matter how small, always have at least one other person review your code before merging with the `master` branch. Additionally, **code should never be pushed directly to master**.
+Every change created to Elemental (aside from *minor* `readme` tweaks) must be created as a seperate branch. Never commit to a branch unless the code as been tested, and only submit a pull request to `master` once the code is ready for production. ***Never, ever accept your own pull request.*** No matter how small, always have at least one other person review your code before merging with the `master` branch. Additionally, **code should never be pushed directly to master**. Treat the `gh-pages` branch in a similar way - do not push code there except to update the version of the editor (because `gh-pages` makes up the LIVE SITE)
 ___
 That's all for now. Remember to check back every week or so to see if there are new updates! Happy coding. :)
