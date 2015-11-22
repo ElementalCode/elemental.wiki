@@ -39,6 +39,9 @@ In order to keep code consistent accross the entire site, we have decided upon u
 (For a javascript guide, go [here](http://google.github.io/styleguide/javascriptguide.xml).)
 > *Exception*: Alphabetising properties in CSS will not be enforced, as it is time consuming and doesn't contribute greatly to readability. Styles should be organized by grouping similar stuff together (e.g.`.red-button` or `.green-button`)
 
+### CSS rules
+The more reusable a class is, the better.  We use scss and compile to css, so please *do* nest classes and selectors to make a cleaner, more visual scss file.  Don't make any single selector too specific (except for special cases such as the header and footer of the site).
+
 ### Pushing Code
 Every change created to Elemental (aside from *minor* `readme` tweaks) must be created as a seperate branch. Never commit to a branch unless the code as been tested, and only submit a pull request to `master` once the code is ready for production. ***Never, ever accept your own pull request.*** No matter how small, always have at least one other person review your code before merging with the `master` branch. Additionally, **code should never be pushed directly to master**. Treat the `gh-pages` branch in a similar way - do not push code there except to update the version of the editor (because `gh-pages` makes up the LIVE SITE)
 ___
