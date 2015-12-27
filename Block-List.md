@@ -1,4 +1,4 @@
-This page uses unformatted Scratchblocks for the magic. Copy and pasta into http://scratchblocks.github.io for previews.
+This page uses unformatted Scratchblocks for the magic. Copy and paste into http://scratchblocks.github.io for previews.
 
     (Page layout ::obsolete)
     
