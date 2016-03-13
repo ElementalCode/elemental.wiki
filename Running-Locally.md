@@ -1,6 +1,6 @@
 ## First time:
 1.  Install Python 2.7
-2.  Run `pip install dj-database-url==0.3.0 Django==1.8.3 whitenoise==2.0.2`
+2.  Run `pip install dj-database-url==0.3.0 Django==1.8.3 whitenoise==2.0.2 django-flat-theme`
 3.  Run `python manage.py migrate`
 3.  Run `python manage.py createsuperuser` and follow the instructions
 
